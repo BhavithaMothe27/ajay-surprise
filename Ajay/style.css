@@ -1,0 +1,192 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5eee5;
+    color: #59483c;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+.password-screen {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.lock {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+p {
+    margin: 12px 0;
+    line-height: 1.7;
+}
+
+input {
+    padding: 14px;
+    width: 280px;
+    border: 1px solid #c7ad94;
+    border-radius: 8px;
+    background: #fffaf4;
+    margin: 20px 0;
+    outline: none;
+}
+
+button {
+    padding: 13px 28px;
+    background: #a88769;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #80634c;
+}
+
+#error {
+    color: #a33b3b;
+}
+.welcome {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.gallery {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.photos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.photo {
+    background: #fffaf4;
+    padding: 12px;
+    width: 230px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transform: rotate(-2deg);
+    transition: 0.3s;
+}
+
+.photo:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.photo:hover {
+    transform: scale(1.06);
+}
+
+.photo img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.photo p {
+    font-size: 15px;
+    margin-top: 12px;
+}
+/* Love Letter */
+
+.love-letter {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.subtitle {
+    margin-bottom: 35px;
+}
+
+.envelope {
+    max-width: 650px;
+    margin: auto;
+    padding: 40px 25px;
+    background: #fffaf4;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.envelope-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.envelope h3 {
+    margin-bottom: 20px;
+}
+
+.letter-content {
+    display: none;
+    margin-top: 35px;
+    padding: 30px;
+    background: #f5eee5;
+    border-radius: 12px;
+    text-align: left;
+    line-height: 1.9;
+    animation: appear 1s ease;
+}
+
+.letter-content p {
+    margin: 18px 0;
+}
+
+.letter-content h2,
+.letter-content h3 {
+    text-align: center;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Final Message */
+
+.final-message {
+    padding: 100px 25px;
+    text-align: center;
+    background: #e9ddd0;
+}
+
+.final-message h1 {
+    margin-bottom: 25px;
+}
+
+.final-message h2 {
+    margin-top: 30px;
+    font-size: 25px;
+}

@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Piece of My Heart 🤍</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="password-screen" id="passwordScreen">
+        <div class="lock">🤍</div>
+        <h1>A Little Surprise For You</h1>
+        <p>Someone has made something special for you...</p>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter your secret password"
+        >
+
+        <button onclick="unlockWebsite()">Unlock My Heart</button>
+
+        <p id="error"></p>
+    </div>
+    <main id="mainWebsite" style="display:none;">
+
+    <!-- Welcome Section -->
+    <section class="welcome">
+        <h1>Hey Nanaa! 🤍</h1>
+        <p>
+            I made this little surprise just for you.
+            Because you deserve something special.
+        </p>
+    </section>
+
+    <!-- Memory Gallery -->
+    <section class="gallery">
+
+        <h2>Our Little Memories 📸</h2>
+
+        <p>Some moments that will always be special to me.</p>
+
+        <div class="photos">
+
+            <div class="photo">
+               <img src="images/photo1.jpg.jpeg">
+                <p>A beautiful memory 🤍</p>
+            </div>
+
+            <div class="photo">
+                "<img src="images/photo2.jpg.jpeg">
+                <p>My favourite moments ✨</p>
+            </div>
+
+            <div class="photo">
+                <img src="images/photo3.jpg.jpeg">
+                <p>Us, always 💗</p>
+            </div>
+
+            <div class="photo">
+                <img src="images/photo4.jpg.jpeg">
+                <p>Memories to cherish forever</p>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Love Letter Section -->
+
+<section class="love-letter">
+
+    <h2>A Little Letter For You 💌</h2>
+
+    <p class="subtitle">
+        There are some things I want you to know...
+    </p>
+
+    <div class="envelope">
+        <div class="envelope-icon">💌</div>
+
+        <h3>To My Favourite Person</h3>
+
+        <button onclick="openLetter()">
+            Open My Letter 🤍
+        </button>
+
+        <div id="letterContent" class="letter-content">
+
+            <h2>Dear Ajay, ❤️</h2>
+
+            <p>
+                I don't need a special occasion to tell you
+                how important you are to me.
+            </p>
+
+            <p>
+                You are one of the most special people in my life.
+                Your presence makes my ordinary days feel
+                a little more beautiful.
+            </p>
+
+            <p>
+                Thank you for being part of my journey,
+                for the little moments, the smiles,
+                and all the memories we create together.
+            </p>
+
+            <p>
+                I may not always express everything perfectly,
+                but I hope you know how much I care about you.
+            </p>
+
+            <p>
+                No matter how busy life gets,
+                I always want us to keep creating beautiful
+                memories together.
+            </p>
+
+            <h3>With lots of love,</h3>
+            <h2>Yours, Chinnu 🤍</h2>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Final Surprise -->
+
+<section class="final-message" id="finalMessage" style="display: none;"></section>
+
+    <h1>One Last Thing... 🤍</h1>
+
+    <p>
+        This website isn't for a birthday,
+        anniversary or any special occasion.
+    </p>
+
+    <p>
+        I just wanted to create something
+        that reminds you how special you are to me.
+    </p>
+
+    <h2>I'm glad you're in my life, Ajay. ❤️</h2>
+
+    <p>Always keep smiling! ✨</p>
+
+</section>
+
+</main>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
